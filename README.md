@@ -1,7 +1,7 @@
 # Hi, I'm Kirill 👋
-### Tech Enthusiast | Focused on Linux and Robotics | C++ & C#
+###  Conflictly App Software Developer | Tech Enthusiast | Focused on Linux and Robotics | C++ & C#
 
-I am 17 years old, and I love figuring out how complex things work — from discrete transistors to object detection.
+I am 18 years old, and I love figuring out how complex things work — from discrete transistors to object detection.
 
 - 🛠 **Current focus:** Embedded Systems, Robotics, Cybersecurity, Web Development, PLC Programming (ST/LD).
 - 🚀 **Early Start:** Started with Scratch & Pascal at age 10; moved to C++ and C# for complex projects.
